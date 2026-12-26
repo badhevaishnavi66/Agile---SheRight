@@ -10,3 +10,6 @@ Vaishnavi Gavali
 Github
 Agile Board
 MarkDown
+##Branching Strategy
+-main:stable code
+-feature branches:individual Feature;
