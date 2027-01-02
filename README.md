@@ -14,7 +14,7 @@ MarkDown
 -main:stable code
 -feature branches:individual Feature;
 
-Feture.Login 
+Feature.Login 
 shows email and password for a login 
 
 Home Page 
