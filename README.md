@@ -40,6 +40,9 @@ As a user, I want to access the emergency section so that I can get important em
 US-6: FAQ Section
 As a user, I want to view frequently asked questions so that I can get answers to common queries.
 
+US-9: User Logout
+As a registered user, I want to log out of the SheRights website so that I can securely end my session and protect my account.
+
 US-7: Navigation
 As a user, I want to navigate between different sections so that I can easily access the required information.
 
