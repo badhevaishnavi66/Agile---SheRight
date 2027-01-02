@@ -1,11 +1,14 @@
 # Agile---SheRight
 Project Description
 This Project is developed as part of an agile practicals assignment to understand team collaboration and version control
+---------------------------------------------------------------------------------------------------------------------------
 ##Team Members 
 Vaishnavi Badhe
 Dnyanavi Kadu
 Bhavana Bhasgi
 Vaishnavi Gavali
+Disha Nichit
+----------------------------------------------------------------------------------------------------------------------------
 ##Tools
 Github
 Agile Board
@@ -20,8 +23,18 @@ shows email and password for a login
 Home Page 
 Women Safety Option What situation you face
 -----------------------------------------------------------------------------------------------------------------------------
+## Stakeholder and Roles – SheRights Project
 
-User Stories – SheRights Website
+| Stakeholder       | Role                                                                                |
+| ----------------- | ----------------------------------------------------------------------------------- |
+| User              | Uses the system to access safety information, legal guidance and emergency details. |
+| Admin             | Manages users, situation categories, legal guidance, emergency contacts and FAQs.   |
+| System Tester     | Tests system functionality and identifies errors.                                   |
+| Management        | Reviews reports and monitors system performance.                                    |
+| Community Support | Provides community resources, support information, awareness and guidance to users. |
+
+-----------------------------------------------------------------------------------------------------------------------------
+##User Stories – SheRights Website 
 
 US-1: User Registration
 As a new user, I want to register on the SheRights website so that I can create an account.
@@ -48,14 +61,9 @@ US-8: Community Support
 As a user, I want to access the community support section so that I can get community support information, helpful resources, and guidance
 
 US-9: User Logout
-As a registered user, I want to log out of the SheRights website so that I can securely end my session and protect my account.
+As a user, I want to log out of the SheRights website so that I can securely end my session.
 
-
-
-
-
--------------------------------------------------------------------------------------------------------------------------------
-
+------------------------------------------------------------------------------------------------------------------------------
 ### 3.2 Acceptance Criteria (Given – When – Then)
 
 US-1: User Registration
@@ -111,3 +119,26 @@ US-9: User Logout
 * Given the user is logged in to the SheRights website.
 * When the user clicks on the Logout button.
 * Then the system should log out the user successfully and redirect them to the home page.
+-----------------------------------------------------------------------------------------------------------------------------
+##Definition of Ready (DoR)
+
+A user story in the SheRights – Women’s Safety & Legal Awareness Portal is considered Ready when:
+
+* Clear description of the feature is available.
+* Acceptance criteria are defined.
+* Website requirements are identified.
+* Required pages and functionalities are decided.
+* Dependencies are identified.
+* The development team understands the requirements.
+------------------------------------------------------------------------------------------------------------------------------
+##Definition of Done (DoD)
+
+A user story in the SheRights website is considered Done when:
+* Website functionality is completed and reviewed.
+* Acceptance criteria are satisfied.
+* User registration and login are tested.
+* All website pages work properly.
+* Navigation links work correctly.
+* Legal guidance, emergency information, FAQ and community support sections are displayed correctly.
+* No major errors remain.
+* Website documentation is updated.
