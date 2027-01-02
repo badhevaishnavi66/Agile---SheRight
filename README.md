@@ -19,6 +19,7 @@ shows email and password for a login
 
 Home Page 
 Women Safety Option What situation you face
+-----------------------------------------------------------------------------------------------------------------------------
 
 User Stories – SheRights Website
 
@@ -40,11 +41,68 @@ As a user, I want to access the emergency section so that I can get important em
 US-6: FAQ Section
 As a user, I want to view frequently asked questions so that I can get answers to common queries.
 
-US-9: User Logout
-As a registered user, I want to log out of the SheRights website so that I can securely end my session and protect my account.
-
 US-7: Navigation
 As a user, I want to navigate between different sections so that I can easily access the required information.
 
 US-8: Community Support
 As a user, I want to access the community support section so that I can get community support information, helpful resources, and guidance
+
+US-9: User Logout
+As a registered user, I want to log out of the SheRights website so that I can securely end my session and protect my account.
+-------------------------------------------------------------------------------------------------------------------------------
+
+### 3.2 Acceptance Criteria (Given – When – Then)
+
+US-1: User Registration
+
+* Given the user is on the registration page.
+* When valid details such as name, email, and password are entered.
+* Then the system should create a new user account.
+
+US-2: User Login
+
+* Given the user has a registered account.
+* When correct email and password are entered.
+* Then the user should be logged in successfully.
+
+US-3: Home Page
+
+* Given the user opens the SheRights website.
+* When the home page is loaded.
+* Then the system should display an introduction to SheRights and navigation options.
+
+US-4: View Situations
+
+* Given the user is on the situations page.
+* When the user selects a safety-related situation.
+* Then the system should display appropriate awareness and guidance.
+
+US-5: Emergency Section
+
+* Given the user opens the emergency section.
+* When the emergency page is displayed.
+* Then the system should provide important emergency information and guidance.
+
+US-6: FAQ Section
+
+* Given the user opens the FAQ page.
+* When the page is loaded.
+* Then the system should display frequently asked questions and their answers.
+
+US-7: Navigation
+
+* Given the user is on any page of the website.
+* When the user clicks on a navigation menu option.
+* Then the system should redirect the user to the selected section.
+
+US-8: Community Support
+
+* Given the user opens the community support section.
+* When the community support page is displayed.
+* Then the system should provide community support information, helpful resources, and guidance to users.
+
+US-9: User Logout
+
+* Given the user is logged in to the SheRights website.
+* When the user clicks on the Logout button.
+* Then the system should log out the user successfully and redirect them to the home page.
