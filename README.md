@@ -49,6 +49,11 @@ As a user, I want to access the community support section so that I can get comm
 
 US-9: User Logout
 As a registered user, I want to log out of the SheRights website so that I can securely end my session and protect my account.
+
+
+
+
+
 -------------------------------------------------------------------------------------------------------------------------------
 
 ### 3.2 Acceptance Criteria (Given – When – Then)
